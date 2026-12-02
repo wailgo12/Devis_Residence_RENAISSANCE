@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Résidence RENAISSANCE — Quel est votre appartement idéal ? | AXXAM PROMO</title>
+    <meta name="description" content="Découvrez La Résidence RENAISSANCE au centre-ville de Sidi Aïch, Béjaïa. Appartements modernes F2, F3, F4 et F5 par AXXAM PROMO. Visitez notre logement témoin et demandez votre devis gratuit.">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            DEFAULT: '#C8102E',
+                            bright: '#DC2626',
+                            dark: '#9B0B23',
+                        },
+                        obsidian: {
+                            DEFAULT: '#0B0B0E',
+                            light: '#141418',
+                            border: '#23232A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased selection:bg-crimson selection:text-white overflow-x-hidden">
+
+    <!-- =========================================================
+         1. STICKY NAVBAR
+    ========================================================== -->
+    <header class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur-md border-b border-obsidian-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo (Image + Crisp SVG Fallback directly in front of AXXAM PROMO) -->
+                <a href="#" class="flex items-center gap-3 group shrink-0">
+                    <!-- Local logo file for GitHub Pages deployment -->
+                    <img
+                        src="logo_axxam_promo_1mb.png"
+                        alt="Logo AXXAM PROMO"
+                        style="height: 44px; width: auto; object-fit: contain;"
+                        class="block shrink-0"
+                        onerror="this.style.display='none'; document.getElementById('axxamSvgFallback').classList.remove('hidden');"
+                    >
+                    <!-- Faithful inline SVG fallback of the AXXAM PROMO emblem -->
+                    <div id="axxamSvgFallback" class="hidden shrink-0" aria-hidden="true">
+                        <svg width="46" height="44" viewBox="0 0 120 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Top black geometric block with silver/white outline -->
+                            <path d="M22 10 H94 L103 44 H50 C38 44 29 40 22 33 V10 Z" fill="#111111" stroke="#E2E8F0" stroke-width="3.5" stroke-linejoin="round"/>
+                            <!-- Bottom L-shaped black geometric block with silver/white outline -->
+                            <path d="M22 54 C32 66 50 78 74 86 H112 V106 H22 V54 Z" fill="#111111" stroke="#E2E8F0" stroke-width="3.5" stroke-linejoin="round"/>
+                            <!-- Diagonal curved crimson-red swoosh/wing with silver trim -->
+                            <path d="M6 18 C24 34 52 44 82 46 L94 84 C60 80 28 58 6 18 Z" fill="#C8102E" stroke="#F8FAFC" stroke-width="4" stroke-linejoin="round"/>
+                            <path d="M12 24 C30 39 54 47 78 49 L87 78 C58 74 32 55 12 24 Z" fill="url(#axxamRedGrad)"/>
+                            <defs>
+                                <linearGradient id="axxamRedGrad" x1="12" y1="24" x2="87" y2="78" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#EF4444"/>
+                                    <stop offset="100%" stop-color="#B91C1C"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white">AXXAM <span class="text-crimson-bright">PROMO</span></span>
+                        <span class="block text-[10px] sm:text-[11px] uppercase tracking-widest text-slate-400 font-medium">La Garantie d'un Professionnel !</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#appartements" class="hover:text-white transition-colors">Appartements</a>
+                    <a href="#atouts" class="hover:text-white transition-colors">Atouts</a>
+                    <a href="#logement-temoin" class="hover:text-white transition-colors">Logement Témoin</a>
+                    <a href="#devis" class="hover:text-white transition-colors">Devis</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </nav>
+
+                <!-- Red CTA Button & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#devis" class="inline-flex items-center gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-crimson hover:bg-crimson-bright text-white text-xs sm:text-sm font-semibold shadow-lg shadow-crimson/25 transition-all active:scale-95">
+                        <span>Demander un devis</span>
+                    </a>
+
+                    <button id="mobileMenuBtn" type="button" aria-label="Ouvrir le menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-obsidian-light border border-obsidian-border transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden md:hidden bg-obsidian-light border-t border-obsidian-border px-4 py-4 space-y-2">
+            <a href="#appartements" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian hover:text-white">Appartements (F2 à F5)</a>
+            <a href="#logement-temoin" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian hover:text-white">Logement Témoin</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-obsidian hover:text-white">Contact</a>
+            <a href="#devis" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-crimson-bright hover:bg-obsidian">Demander un devis gratuit</a>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. HERO SECTION (DARK ARCHITECTURAL THEME)
+    ========================================================== -->
+    <section class="relative bg-obsidian text-white overflow-hidden">
+        <!-- Architectural Blueprint SVG Background -->
+        <div class="absolute inset-0 pointer-events-none opacity-25" aria-hidden="true">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="archGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+                        <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#334155" stroke-width="0.7" />
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#archGrid)" />
+                <!-- Architectural Diagonal Crimson Accent Lines -->
+                <line x1="0" y1="85%" x2="35%" y2="0" stroke="#C8102E" stroke-width="1.5" stroke-opacity="0.55" />
+                <line x1="65%" y1="100%" x2="100%" y2="15%" stroke="#C8102E" stroke-width="1.5" stroke-opacity="0.45" />
+                <circle cx="82%" cy="28%" r="180" fill="none" stroke="#C8102E" stroke-width="1" stroke-dasharray="6 6" stroke-opacity="0.35" />
+            </svg>
+        </div>
+        <!-- Subtle Crimson Radial Glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-crimson/20 rounded-full blur-3xl pointer-events-none" aria-hidden="true"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+            <div class="max-w-3xl">
+                <!-- Location Badge -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian-light border border-crimson/40 text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-200 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-crimson-bright animate-pulse"></span>
+                    <span>CENTRE-VILLE DE SIDI AÏCH • BÉJAÏA</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.1] text-white mb-6">
+                    QUEL EST VOTRE <span class="text-crimson-bright">APPARTEMENT IDÉAL</span> ?
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-base sm:text-lg lg:text-xl text-slate-300 leading-relaxed max-w-2xl mb-9">
+                    <strong class="text-white font-semibold">La Résidence RENAISSANCE</strong> — Des appartements modernes du <span class="text-white font-semibold">F2 au F5</span> conçus pour changer votre quotidien, au cœur de Sidi Aïch.
+                </p>
+
+                <!-- Dual CTAs -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#devis" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-crimson hover:bg-crimson-bright text-white font-display font-bold text-base shadow-xl shadow-crimson/30 transition-all active:scale-[0.98]">
+                        <span>Demander un devis gratuit</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </a>
+
+                    <button type="button" id="heroVisitBtn" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-transparent hover:bg-white/5 text-white border border-slate-600 hover:border-white font-display font-semibold text-base transition-all active:scale-[0.98]">
+                        <svg class="w-5 h-5 text-crimson-bright" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        <span>Visiter le logement témoin</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Key Trust Metrics Bar -->
+            <div class="mt-14 pt-8 border-t border-obsidian-border grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="flex items-center gap-3 p-3.5 rounded-xl bg-obsidian-light/80 border border-obsidian-border">
+                    <div class="w-10 h-10 rounded-lg bg-crimson/15 text-crimson-bright flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg>
+                    </div>
+                    <div>
+                        <p class="font-display font-bold text-sm sm:text-base text-white">F2 • F3 • F4 • F5</p>
+                        <p class="text-xs text-slate-400">Typologies variées</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 p-3.5 rounded-xl bg-obsidian-light/80 border border-obsidian-border">
+                    <div class="w-10 h-10 rounded-lg bg-crimson/15 text-crimson-bright flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                    </div>
+                    <div>
+                        <p class="font-display font-bold text-sm sm:text-base text-white">Centre-ville Sidi Aïch</p>
+                        <p class="text-xs text-slate-400">Emplacement stratégique</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 p-3.5 rounded-xl bg-obsidian-light/80 border border-obsidian-border">
+                    <div class="w-10 h-10 rounded-lg bg-crimson/15 text-crimson-bright flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 5.25a3 3 0 013 3m3 0a6 6 0 01-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H8.25v2.25H6v2.25H2.25v-2.818c0-.597.237-1.17.659-1.591l6.499-6.499c.404-.404.527-1 .43-1.563A6 6 0 1121.75 8.25z" /></svg>
+                    </div>
+                    <div>
+                        <p class="font-display font-bold text-sm sm:text-base text-white">Logement Témoin</p>
+                        <p class="text-xs text-slate-400">Ouvert aux visites</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 p-3.5 rounded-xl bg-obsidian-light/80 border border-obsidian-border">
+                    <div class="w-10 h-10 rounded-lg bg-crimson/15 text-crimson-bright flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+                    </div>
+                    <div>
+                        <p class="font-display font-bold text-sm sm:text-base text-white">AXXAM PROMO</p>
+                        <p class="text-xs text-slate-400">La Garantie d'un Professionnel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         3. INTERACTIVE APARTMENT TYPOLOGY SELECTOR
+    ========================================================== -->
+    <section id="appartements" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                <span class="inline-block px-3 py-1 rounded-full bg-crimson/10 text-crimson text-xs font-bold uppercase tracking-widest mb-3">
+                    La Résidence RENAISSANCE
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-obsidian tracking-tight mb-4">
+                    Choisissez votre futur espace
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Cliquez sur la typologie qui correspond à votre projet pour pré-remplir votre demande de devis personnalisé.
+                </p>
+            </div>
+
+            <!-- 4 Interactive Typology Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6" id="typologyGrid">
+                <!-- F2 Card -->
+                <div class="typology-card group cursor-pointer rounded-2xl bg-white border-2 border-slate-200 p-6 transition-all duration-200 hover:border-crimson/60 hover:shadow-xl flex flex-col justify-between" data-type="F2" role="button" tabindex="0" aria-pressed="false">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="type-badge font-display font-extrabold text-2xl px-4 py-1.5 rounded-xl bg-slate-100 text-obsidian transition-colors">F2</span>
+                            <span class="select-indicator w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center transition-colors">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white opacity-0 transition-opacity"></span>
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-obsidian mb-2">Pratique & Rentable</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Idéal pour un 1er achat immobilier ou un investissement locatif rentable au centre-ville de Sidi Aïch.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-500 mb-6">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>Agencement optimisé</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>Forte demande locative</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="card-cta w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-obsidian group-hover:bg-obsidian group-hover:text-white transition-colors">
+                        Demander un devis F2
+                    </button>
+                </div>
+
+                <!-- F3 Card (Default Selected) -->
+                <div class="typology-card group cursor-pointer rounded-2xl bg-obsidian text-white border-2 border-crimson p-6 shadow-xl shadow-crimson/15 transition-all duration-200 flex flex-col justify-between" data-type="F3" role="button" tabindex="0" aria-pressed="true">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="type-badge font-display font-extrabold text-2xl px-4 py-1.5 rounded-xl bg-crimson text-white transition-colors">F3</span>
+                            <span class="select-indicator w-6 h-6 rounded-full border-2 border-crimson bg-crimson flex items-center justify-center transition-colors">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white opacity-100 transition-opacity"></span>
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Confort Moderne</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-5">
+                            L'équilibre parfait pour un jeune couple ou une petite famille recherchant confort, lumière et commodités.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson-bright"></span>Séjour lumineux & cuisine moderne</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson-bright"></span>Le choix le plus demandé</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="card-cta w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-crimson text-white hover:bg-crimson-bright transition-colors">
+                        Demander un devis F3
+                    </button>
+                </div>
+
+                <!-- F4 Card -->
+                <div class="typology-card group cursor-pointer rounded-2xl bg-white border-2 border-slate-200 p-6 transition-all duration-200 hover:border-crimson/60 hover:shadow-xl flex flex-col justify-between" data-type="F4" role="button" tabindex="0" aria-pressed="false">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="type-badge font-display font-extrabold text-2xl px-4 py-1.5 rounded-xl bg-slate-100 text-obsidian transition-colors">F4</span>
+                            <span class="select-indicator w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center transition-colors">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white opacity-0 transition-opacity"></span>
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-obsidian mb-2">Espace Familial</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Des volumes généreux et bien distribués, pensés pour offrir à chaque membre de la famille son propre espace.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-500 mb-6">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>Séparation espace jour / nuit</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>Proche écoles & commerces</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="card-cta w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-obsidian group-hover:bg-obsidian group-hover:text-white transition-colors">
+                        Demander un devis F4
+                    </button>
+                </div>
+
+                <!-- F5 Card -->
+                <div class="typology-card group cursor-pointer rounded-2xl bg-white border-2 border-slate-200 p-6 transition-all duration-200 hover:border-crimson/60 hover:shadow-xl flex flex-col justify-between" data-type="F5" role="button" tabindex="0" aria-pressed="false">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="type-badge font-display font-extrabold text-2xl px-4 py-1.5 rounded-xl bg-slate-100 text-obsidian transition-colors">F5</span>
+                            <span class="select-indicator w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center transition-colors">
+                                <span class="w-2.5 h-2.5 rounded-full bg-white opacity-0 transition-opacity"></span>
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-obsidian mb-2">Grand Standing</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            De vastes pièces de réception et des finitions soignées pour un cadre de vie d'exception sans compromis.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-500 mb-6">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>Volumes généreux & prestige</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>Idéal grande famille</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="card-cta w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-obsidian group-hover:bg-obsidian group-hover:text-white transition-colors">
+                        Demander un devis F5
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4. "VISITEZ NOTRE LOGEMENT TÉMOIN" HIGHLIGHT SECTION
+    ========================================================== -->
+    <section id="logement-temoin" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-obsidian text-white overflow-hidden shadow-2xl border border-obsidian-border grid grid-cols-1 lg:grid-cols-12">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 flex flex-col justify-center">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-crimson/20 border border-crimson/40 text-crimson-bright text-xs font-bold uppercase tracking-widest w-fit mb-5">
+                        Visite sur place • Sidi Aïch
+                    </div>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-tight leading-tight mb-4">
+                        Ne choisissez pas sur plan : <span class="text-crimson-bright">visitez notre logement témoin</span>
+                    </h2>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+                        Découvrez concrètement nos finitions réelles sur place avant de vous engager. Nos conseillers vous accueillent pour une visite privée à La Résidence RENAISSANCE.
+                    </p>
+
+                    <!-- 3 Concrete Advantages -->
+                    <div class="space-y-4 mb-9">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-lg bg-crimson/20 text-crimson-bright flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-white">Qualité des finitions</h3>
+                                <p class="text-xs sm:text-sm text-slate-400">Constatez par vous-même le soin apporté aux matériaux, revêtements et menuiseries.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-lg bg-crimson/20 text-crimson-bright flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-white">Luminosité & agencement</h3>
+                                <p class="text-xs sm:text-sm text-slate-400">Appréciez les volumes réels, l'orientation et la circulation entre chaque pièce.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-lg bg-crimson/20 text-crimson-bright flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-white">Accompagnement personnalisé par nos conseillers</h3>
+                                <p class="text-xs sm:text-sm text-slate-400">Étude des plans disponibles et solutions de financement adaptées à votre budget.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button type="button" id="bookVisitCta" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-crimson hover:bg-crimson-bright text-white font-display font-bold text-sm sm:text-base shadow-lg shadow-crimson/25 transition-all active:scale-95 w-full sm:w-auto">
+                            <span>Réserver ma visite du logement témoin</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" /></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Architectural Graphic Panel (No fake stock photos) -->
+                <div class="lg:col-span-5 relative bg-obsidian-light border-t lg:border-t-0 lg:border-l border-obsidian-border p-8 sm:p-12 flex flex-col justify-between overflow-hidden">
+                    <svg class="absolute inset-0 w-full h-full opacity-20 pointer-events-none" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <rect x="30" y="30" width="340" height="340" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+                        <rect x="70" y="70" width="260" height="260" stroke="#C8102E" stroke-width="1.5"/>
+                        <line x1="70" y1="200" x2="330" y2="200" stroke="#94A3B8" stroke-width="1"/>
+                        <line x1="200" y1="70" x2="200" y2="330" stroke="#94A3B8" stroke-width="1"/>
+                        <path d="M200 200 A 60 60 0 0 1 260 260" stroke="#C8102E" stroke-width="2"/>
+                    </svg>
+
+                    <div class="relative z-10">
+                        <span class="text-xs font-mono uppercase tracking-widest text-slate-400">Plan & Finitions • Réel</span>
+                        <p class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">
+                            LA RÉSIDENCE <span class="text-crimson-bright block">RENAISSANCE</span>
+                        </p>
+                    </div>
+
+                    <div class="relative z-10 my-8 p-6 rounded-2xl bg-obsidian/90 border border-obsidian-border backdrop-blur-sm">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Accueil ouvert</span>
+                        </div>
+                        <p class="text-sm text-slate-200 font-medium mb-1">Centre-ville de Sidi Aïch, Béjaïa</p>
+                        <p class="text-xs text-slate-400">Visites sur rendez-vous avec un conseiller AXXAM PROMO.</p>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between text-xs text-slate-400 border-t border-obsidian-border pt-4">
+                        <span>AXXAM PROMO</span>
+                        <span class="text-white font-semibold">0770 19 92 02</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4B. TRUST & ADVANTAGES SECTION
+    ========================================================== -->
+    <section id="atouts" class="py-14 sm:py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+                <span class="inline-block px-3 py-1 rounded-full bg-crimson/10 text-crimson text-xs font-bold uppercase tracking-widest mb-3">
+                    Pourquoi choisir AXXAM PROMO ?
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-obsidian tracking-tight">
+                    Les atouts de La Résidence RENAISSANCE
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-crimson/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-obsidian mb-1.5">Emplacement stratégique</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Au centre-ville de Sidi Aïch, à proximité immédiate des écoles, commerces et transports.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-crimson/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75" /></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-obsidian mb-1.5">Architectures & finitions soignées</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Des matériaux sélectionnés avec rigueur et des espaces pensés pour votre confort quotidien.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-crimson/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z" /></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-obsidian mb-1.5">Modalités de paiement flexibles</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Solutions adaptées à votre budget : paiement comptant, par tranches ou accompagnement bancaire.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-crimson/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-obsidian mb-1.5">La Garantie d'un Professionnel</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">L'expertise et le sérieux d'AXXAM PROMO pour sécuriser votre investissement immobilier.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         5. LEAD GENERATION FORM ("DEMANDEZ VOTRE DEVIS")
+    ========================================================== -->
+    <section id="devis" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10 sm:mb-12">
+                <span class="inline-block px-3 py-1 rounded-full bg-crimson/10 text-crimson text-xs font-bold uppercase tracking-widest mb-3">
+                    Gratuit & Sans engagement
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-obsidian tracking-tight mb-3">
+                    Demandez votre devis personnalisé
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base max-w-xl mx-auto">
+                    Recevez nos tarifs, plans disponibles et modalités de paiement directement par téléphone ou WhatsApp.
+                </p>
+            </div>
+
+            <!-- Form Container -->
+            <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-200 p-6 sm:p-10">
+                <form id="quoteForm" novalidate class="space-y-6">
+                    <!-- Step 1: Synchronized Typology Pill Selector -->
+                    <div>
+                        <label class="block text-sm font-display font-bold text-obsidian mb-3">
+                            1. Typologie souhaitée <span class="text-crimson">*</span>
+                        </label>
+                        <div class="grid grid-cols-4 gap-2.5 sm:gap-4" id="formTypologyPills">
+                            <button type="button" data-pill="F2" class="typology-pill py-3 px-2 rounded-xl font-display font-bold text-sm sm:text-base border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-crimson/50 transition-all">F2</button>
+                            <button type="button" data-pill="F3" class="typology-pill py-3 px-2 rounded-xl font-display font-bold text-sm sm:text-base border-2 border-crimson bg-crimson text-white shadow-md shadow-crimson/25 transition-all">F3</button>
+                            <button type="button" data-pill="F4" class="typology-pill py-3 px-2 rounded-xl font-display font-bold text-sm sm:text-base border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-crimson/50 transition-all">F4</button>
+                            <button type="button" data-pill="F5" class="typology-pill py-3 px-2 rounded-xl font-display font-bold text-sm sm:text-base border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-crimson/50 transition-all">F5</button>
+                        </div>
+                        <input type="hidden" id="selectedTypology" name="typologie" value="F3">
+                    </div>
+
+                    <!-- Step 2: Mode de financement -->
+                    <div>
+                        <label for="financement" class="block text-sm font-display font-bold text-obsidian mb-2">
+                            2. Mode de financement souhaité
+                        </label>
+                        <select id="financement" name="financement" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3.5 text-sm sm:text-base text-obsidian focus:border-crimson focus:bg-white focus:outline-none focus:ring-2 focus:ring-crimson/20 transition-all">
+                            <option value="Paiement par tranches">Paiement par tranches</option>
+                            <option value="Paiement comptant">Paiement comptant</option>
+                            <option value="Crédit bancaire / À définir">Crédit bancaire / À définir</option>
+                        </select>
+                    </div>
+
+                    <!-- Step 3: Contact Details -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="fullName" class="block text-sm font-display font-bold text-obsidian mb-2">
+                                Nom & Prénom <span class="text-crimson">*</span>
+                            </label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Ex : Karim Benali" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3.5 text-sm sm:text-base text-obsidian placeholder:text-slate-400 focus:border-crimson focus:bg-white focus:outline-none focus:ring-2 focus:ring-crimson/20 transition-all">
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-display font-bold text-obsidian mb-2">
+                                Téléphone <span class="text-crimson">*</span>
+                            </label>
+                            <input type="tel" id="phone" name="phone" required placeholder="07XX XX XX XX" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3.5 text-sm sm:text-base text-obsidian placeholder:text-slate-400 focus:border-crimson focus:bg-white focus:outline-none focus:ring-2 focus:ring-crimson/20 transition-all">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="emailOrWilaya" class="block text-sm font-display font-bold text-obsidian mb-2">
+                            Email <span class="text-slate-400 font-normal">(optionnel)</span>
+                        </label>
+                        <input type="email" id="emailOrWilaya" name="emailOrWilaya" placeholder="Ex : nom@exemple.com" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3.5 text-sm sm:text-base text-obsidian placeholder:text-slate-400 focus:border-crimson focus:bg-white focus:outline-none focus:ring-2 focus:ring-crimson/20 transition-all">
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-display font-bold text-obsidian mb-2">
+                            Message / Questions <span class="text-slate-400 font-normal">(optionnel)</span>
+                        </label>
+                        <textarea id="message" name="message" rows="3" placeholder="Précisez vos questions (étage souhaité, disponibilité, financement...)" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm sm:text-base text-obsidian placeholder:text-slate-400 focus:border-crimson focus:bg-white focus:outline-none focus:ring-2 focus:ring-crimson/20 transition-all"></textarea>
+                    </div>
+
+                    <!-- Visit Checkbox -->
+                    <label class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer hover:border-crimson/40 transition-colors">
+                        <input type="checkbox" id="visitCheckbox" name="visiteTemoin" class="mt-1 w-4 h-4 rounded border-slate-300 text-crimson focus:ring-crimson accent-crimson">
+                        <span class="text-sm text-slate-700 font-medium">
+                            Je souhaite également prendre rendez-vous pour <strong class="text-obsidian">visiter le logement témoin</strong> à Sidi Aïch.
+                        </span>
+                    </label>
+
+                    <!-- Inline Validation Error Box -->
+                    <div id="formError" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-medium"></div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submitBtn" class="w-full py-4 px-6 rounded-xl bg-crimson hover:bg-crimson-bright text-white font-display font-bold text-base sm:text-lg shadow-xl shadow-crimson/25 transition-all active:scale-[0.99] flex items-center justify-center gap-2.5">
+                        <span>Recevoir mon devis gratuit</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" /></svg>
+                    </button>
+
+                    <p class="text-center text-xs text-slate-400">
+                        Vos informations restent strictement confidentielles et sont uniquement utilisées par l'équipe commerciale d'AXXAM PROMO.
+                    </p>
+                </form>
+
+                <!-- Confirmation Panel (Shown after successful submission) -->
+                <div id="confirmationPanel" class="hidden text-center py-6 space-y-6">
+                    <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h3 class="font-display font-extrabold text-2xl text-obsidian mb-2">Demande enregistrée avec succès !</h3>
+                        <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                            Merci <span id="confirmName" class="font-bold text-obsidian"></span>. Un conseiller <strong>AXXAM PROMO</strong> vous contactera très rapidement au <span id="confirmPhone" class="font-bold text-obsidian"></span>.
+                        </p>
+                    </div>
+
+                    <!-- Summary Box -->
+                    <div class="max-w-md mx-auto rounded-2xl bg-slate-50 border border-slate-200 p-5 text-left text-sm space-y-2">
+                        <div class="flex justify-between">
+                            <span class="text-slate-500">Résidence :</span>
+                            <span class="font-bold text-obsidian">La Résidence RENAISSANCE</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500">Typologie choisie :</span>
+                            <span id="confirmType" class="font-bold text-crimson"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500">Financement :</span>
+                            <span id="confirmFinance" class="font-semibold text-obsidian"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500">Visite logement témoin :</span>
+                            <span id="confirmVisit" class="font-semibold text-obsidian"></span>
+                        </div>
+                    </div>
+
+                    <!-- Direct Pre-filled WhatsApp Action -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                        <a id="whatsappDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm sm:text-base shadow-lg shadow-emerald-600/20 transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.359 2.422 1.5.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/></svg>
+                            <span>Discuter immédiatement sur WhatsApp</span>
+                        </a>
+
+                        <button type="button" id="resetFormBtn" class="w-full sm:w-auto px-5 py-3.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 font-semibold text-sm transition-colors">
+                            Nouvelle demande
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         6. CONTACT & FOOTER
+    ========================================================== -->
+    <footer id="contact" class="bg-obsidian text-slate-300 border-t border-obsidian-border pb-24 sm:pb-12 pt-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-obsidian-border">
+                <!-- Brand Column -->
+                <div>
+                    <p class="font-display font-extrabold text-xl text-white tracking-tight">
+                        AXXAM <span class="text-crimson-bright">PROMO</span>
+                    </p>
+                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-1 mb-4">
+                        La Garantie d'un Professionnel
+                    </p>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        La Résidence RENAISSANCE — Appartements modernes F2, F3, F4 et F5 au centre-ville de Sidi Aïch, Béjaïa.
+                    </p>
+                </div>
+
+                <!-- Direct Contact Column -->
+                <div>
+                    <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Contact Direct</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <a href="tel:0770199202" class="inline-flex items-center gap-2.5 text-slate-300 hover:text-white transition-colors">
+                                <span class="w-2 h-2 rounded-full bg-crimson-bright"></span>
+                                <span class="font-semibold">0770 19 92 02</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:0770222327" class="inline-flex items-center gap-2.5 text-slate-300 hover:text-white transition-colors">
+                                <span class="w-2 h-2 rounded-full bg-crimson-bright"></span>
+                                <span class="font-semibold">0770 22 23 27</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.axxampromo.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-slate-300 hover:text-crimson-bright transition-colors">
+                                <span class="w-2 h-2 rounded-full bg-slate-500"></span>
+                                <span>www.axxampromo.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Social Media Column -->
+                <div>
+                    <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Suivez-nous</h3>
+                    <div class="flex items-center gap-3">
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook AXXAM PROMO" class="w-10 h-10 rounded-xl bg-obsidian-light border border-obsidian-border hover:border-crimson hover:text-white flex items-center justify-center transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                        </a>
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram AXXAM PROMO" class="w-10 h-10 rounded-xl bg-obsidian-light border border-obsidian-border hover:border-crimson hover:text-white flex items-center justify-center transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/213770199202?text=Bonjour%20AXXAM%20PROMO,%20je%20souhaite%20avoir%20des%20informations%20sur%20La%20R%C3%A9sidence%20RENAISSANCE%20%C3%A0%20Sidi%20A%C3%AFch." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp AXXAM PROMO" class="w-10 h-10 rounded-xl bg-obsidian-light border border-obsidian-border hover:border-emerald-500 hover:text-emerald-400 flex items-center justify-center transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.359 2.422 1.5.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>© <span id="currentYear"></span> AXXAM PROMO — Tous droits réservés.</p>
+                <p>La Résidence RENAISSANCE • Sidi Aïch, Béjaïa</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         FLOATING MOBILE QUICK-ACTION BAR (WhatsApp + Call)
+    ========================================================== -->
+    <div class="fixed bottom-4 inset-x-4 z-40 sm:hidden flex items-center gap-2.5">
+        <a href="tel:+213770199202" class="flex-1 flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-obsidian text-white border border-slate-700 font-display font-bold text-sm shadow-2xl">
+            <svg class="w-4 h-4 text-crimson-bright" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            <span>Appeler</span>
+        </a>
+        <a href="https://wa.me/213770199202?text=Bonjour%20AXXAM%20PROMO,%20je%20souhaite%20demander%20un%20devis%20pour%20La%20R%C3%A9sidence%20RENAISSANCE." target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-emerald-600 text-white font-display font-bold text-sm shadow-2xl">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.359 2.422 1.5.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/></svg>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- =========================================================
+         INTERACTIVE JAVASCRIPT LOGIC
+    ========================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year in footer
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // Typology Synchronization (Cards <-> Form Pills)
+            const typologyCards = document.querySelectorAll('.typology-card');
+            const typologyPills = document.querySelectorAll('.typology-pill');
+            const selectedTypologyInput = document.getElementById('selectedTypology');
+
+            function selectTypology(type) {
+                selectedTypologyInput.value = type;
+
+                // Update Cards Styling
+                typologyCards.forEach(card => {
+                    const isSelected = card.dataset.type === type;
+                    const badge = card.querySelector('.type-badge');
+                    const indicator = card.querySelector('.select-indicator');
+                    const dot = indicator.querySelector('span');
+                    const title = card.querySelector('h3');
+                    const desc = card.querySelector('p');
+                    const list = card.querySelector('ul');
+                    const cta = card.querySelector('.card-cta');
+
+                    card.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+
+                    if (isSelected) {
+                        card.className = 'typology-card group cursor-pointer rounded-2xl bg-obsidian text-white border-2 border-crimson p-6 shadow-xl shadow-crimson/15 transition-all duration-200 flex flex-col justify-between';
+                        badge.className = 'type-badge font-display font-extrabold text-2xl px-4 py-1.5 rounded-xl bg-crimson text-white transition-colors';
+                        indicator.className = 'select-indicator w-6 h-6 rounded-full border-2 border-crimson bg-crimson flex items-center justify-center transition-colors';
+                        dot.classList.remove('opacity-0');
+                        dot.classList.add('opacity-100');
+                        title.className = 'font-display font-bold text-lg text-white mb-2';
+                        desc.className = 'text-sm text-slate-300 leading-relaxed mb-5';
+                        list.className = 'space-y-2 text-xs text-slate-300 mb-6';
+                        cta.className = 'card-cta w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-crimson text-white hover:bg-crimson-bright transition-colors';
+                    } else {
+                        card.className = 'typology-card group cursor-pointer rounded-2xl bg-white border-2 border-slate-200 p-6 transition-all duration-200 hover:border-crimson/60 hover:shadow-xl flex flex-col justify-between';
+                        badge.className = 'type-badge font-display font-extrabold text-2xl px-4 py-1.5 rounded-xl bg-slate-100 text-obsidian transition-colors';
+                        indicator.className = 'select-indicator w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center transition-colors';
+                        dot.classList.remove('opacity-100');
+                        dot.classList.add('opacity-0');
+                        title.className = 'font-display font-bold text-lg text-obsidian mb-2';
+                        desc.className = 'text-sm text-slate-600 leading-relaxed mb-5';
+                        list.className = 'space-y-2 text-xs text-slate-500 mb-6';
+                        cta.className = 'card-cta w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-obsidian group-hover:bg-obsidian group-hover:text-white transition-colors';
+                    }
+                });
+
+                // Update Form Pills Styling
+                typologyPills.forEach(pill => {
+                    const isSelected = pill.dataset.pill === type;
+                    if (isSelected) {
+                        pill.className = 'typology-pill py-3 px-2 rounded-xl font-display font-bold text-sm sm:text-base border-2 border-crimson bg-crimson text-white shadow-md shadow-crimson/25 transition-all';
+                    } else {
+                        pill.className = 'typology-pill py-3 px-2 rounded-xl font-display font-bold text-sm sm:text-base border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-crimson/50 transition-all';
+                    }
+                });
+            }
+
+            // Card Click & Keyboard Listeners
+            typologyCards.forEach(card => {
+                const handleSelect = (shouldScroll) => {
+                    selectTypology(card.dataset.type);
+                    if (shouldScroll) {
+                        document.getElementById('devis').scrollIntoView({ behavior: 'smooth' });
+                    }
+                };
+
+                card.addEventListener('click', (e) => {
+                    const clickedCta = e.target.closest('.card-cta');
+                    handleSelect(Boolean(clickedCta));
+                });
+
+                card.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        handleSelect(false);
+                    }
+                });
+            });
+
+            // Form Pill Click Listeners
+            typologyPills.forEach(pill => {
+                pill.addEventListener('click', () => selectTypology(pill.dataset.pill));
+            });
+
+            // "Visiter le logement témoin" CTA Buttons -> Scroll & Auto-check visit checkbox
+            const visitCheckbox = document.getElementById('visitCheckbox');
+            const scrollToFormWithVisit = () => {
+                visitCheckbox.checked = true;
+                document.getElementById('devis').scrollIntoView({ behavior: 'smooth' });
+            };
+            document.getElementById('heroVisitBtn').addEventListener('click', scrollToFormWithVisit);
+            document.getElementById('bookVisitCta').addEventListener('click', scrollToFormWithVisit);
+
+            // Lead Generation Form Submission
+            const quoteForm = document.getElementById('quoteForm');
+            const formError = document.getElementById('formError');
+            const confirmationPanel = document.getElementById('confirmationPanel');
+            const resetFormBtn = document.getElementById('resetFormBtn');
+            const submitBtn = document.getElementById('submitBtn');
+            const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwdxxaGxCyBO3-JrUzT1MijsqjMLg0UFLjZ04pjkVV5_Uj2DERusScEUEfYOgX9fUr7/exec';
+
+            quoteForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                formError.classList.add('hidden');
+                formError.textContent = '';
+
+                const typologie = selectedTypologyInput.value;
+                const financement = document.getElementById('financement').value;
+                const fullName = document.getElementById('fullName').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const emailOrWilaya = document.getElementById('emailOrWilaya').value.trim();
+                const message = document.getElementById('message').value.trim();
+                const visiteTemoin = visitCheckbox.checked;
+
+                // Basic Validation
+                if (!fullName || fullName.length < 2) {
+                    formError.textContent = 'Veuillez saisir votre nom et prénom.';
+                    formError.classList.remove('hidden');
+                    document.getElementById('fullName').focus();
+                    return;
+                }
+
+                const cleanPhone = phone.replace(/\s+/g, '');
+                if (!cleanPhone || cleanPhone.length < 9) {
+                    formError.textContent = 'Veuillez saisir un numéro de téléphone valide (ex : 0770 19 92 02).';
+                    formError.classList.remove('hidden');
+                    document.getElementById('phone').focus();
+                    return;
+                }
+
+                // Capture utm_source from URL if present
+                const urlParams = new URLSearchParams(window.location.search);
+                const utmSource = urlParams.get('utm_source');
+
+                // Combine optional details cleanly into the message column
+                const extraDetails = [
+                    `Financement : ${financement}`,
+                    emailOrWilaya ? `Email : ${emailOrWilaya}` : '',
+                    message
+                ].filter(Boolean).join(' | ');
+
+                // Exact payload keys matching Google Apps Script doPost(e)
+                const leadPayload = {
+                    nom: fullName,
+                    telephone: phone,
+                    type_appartement: typologie,
+                    visite_temoin: visiteTemoin,
+                    message: extraDetails,
+                    source: utmSource || 'Landing Page Facebook - Résidence Renaissance'
+                };
+
+                // Loading state on submit button
+                const originalBtnHtml = submitBtn.innerHTML;
+                submitBtn.disabled = true;
+                submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+                submitBtn.innerHTML = `
+                    <svg class="animate-spin w-5 h-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span>Envoi en cours...</span>
+                `;
+
+                try {
+                    await fetch(GOOGLE_SCRIPT_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(leadPayload)
+                    });
+                } catch (err) {
+                    console.error('Erreur envoi Google Sheets:', err);
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+                    submitBtn.innerHTML = originalBtnHtml;
+                }
+
+                // Populate Confirmation Panel
+                document.getElementById('confirmName').textContent = fullName;
+                document.getElementById('confirmPhone').textContent = phone;
+                document.getElementById('confirmType').textContent = `Appartement ${typologie}`;
+                document.getElementById('confirmFinance').textContent = financement;
+                document.getElementById('confirmVisit').textContent = visiteTemoin ? 'Oui, demandée' : 'Non';
+
+                // Build Pre-filled WhatsApp URL
+                const waMessage = `Bonjour AXXAM PROMO, je m'appelle ${fullName}. Je souhaite recevoir un devis pour un appartement ${typologie} à La Résidence RENAISSANCE (Sidi Aïch). Mode de financement : ${financement}.${visiteTemoin ? ' Je souhaite également visiter le logement témoin.' : ''}`;
+                document.getElementById('whatsappDirectLink').href = `https://wa.me/213770199202?text=${encodeURIComponent(waMessage)}`;
+
+                // Switch to Confirmation View
+                quoteForm.classList.add('hidden');
+                confirmationPanel.classList.remove('hidden');
+            });
+
+            // Reset Form Button
+            resetFormBtn.addEventListener('click', () => {
+                quoteForm.reset();
+                selectTypology('F3');
+                confirmationPanel.classList.add('hidden');
+                quoteForm.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
